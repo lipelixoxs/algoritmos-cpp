@@ -8,6 +8,6 @@ Coleção de exercícios acadêmicos desenvolvidos durante o curso Técnico em I
 
 Cada arquivo possui seu próprio ponto de entrada. Compile individualmente com um compilador C++17, por exemplo:
 
-    g++ -std=c++17 "funcoes/Conversao de temperaturas.cpp" -o exemplo
+    g++ -std=c++17 "vetores/ordem crescente.cpp" -o exemplo
 
 Exercícios de estudo; a compilação e os testes de comportamento de cada programa ainda não foram verificados nesta publicação. Provas foram deixadas de fora desta seleção.
