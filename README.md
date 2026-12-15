@@ -1,13 +1,21 @@
 # Algoritmos em C++
 
-Coleção de exercícios acadêmicos desenvolvidos durante o curso Técnico em Informática do IFMS, organizados por assunto.
+[![CI](https://github.com/lipelixoxs/algoritmos-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/lipelixoxs/algoritmos-cpp/actions/workflows/ci.yml)
 
-- Vetores, ordenação e operações sobre conjuntos de valores.
-- Funções, procedimentos e programas com menus.
-- Registros (structs) e manipulação de dados.
+Coleção de exercícios acadêmicos do IFMS organizados por tema, com foco em lógica de programação.
 
-Cada arquivo possui seu próprio ponto de entrada. Compile individualmente com um compilador C++17, por exemplo:
+| Pasta | Conteúdo |
+| --- | --- |
+| [funcoes](funcoes) | Funções, procedimentos, menus e cálculos |
+| [vetores](vetores) | Vetores, ordenação e manipulação de valores |
+| [registros](registros) | Structs e registros |
+
+Cada arquivo é um exercício independente. Exemplo de compilação com GCC e C++17:
 
     g++ -std=c++17 "vetores/ordem crescente.cpp" -o exemplo
 
-Exercícios de estudo; a compilação e os testes de comportamento de cada programa ainda não foram verificados nesta publicação. Provas foram deixadas de fora desta seleção.
+A CI verifica a sintaxe dos arquivos C++ individualmente. Os resultados de execução e casos de borda não foram testados de forma exaustiva. Provas não fazem parte da seleção.
+
+## English summary
+
+Independent C++ exercises on functions, arrays, sorting and structures. CI checks C++17 syntax for all source files.
